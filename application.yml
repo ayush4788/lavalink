@@ -1,0 +1,33 @@
+server:
+  port: 2333
+  address: 0.0.0.0
+
+lavalink:
+  server:
+    password: "youshallnotpass"
+
+    # Disable unused sources (saves CPU)
+    sources:
+      youtube: false
+      soundcloud: false
+      bandcamp: false
+      twitch: false
+      vimeo: false
+      http: true
+      local: false
+
+    # Buffer settings (lower = less CPU, slightly more latency)
+    bufferDurationMs: 400
+    frameBufferDurationMs: 1000
+
+    # Reduce CPU usage
+    opusEncodingQuality: 5   # default 10 → lower = less CPU
+    resamplingQuality: LOW   # LOW / MEDIUM / HIGH
+
+plugins:
+  youtube:
+    enabled: true
+
+logging:
+  level:
+    root: WARN   # reduce log spam (less CPU)
